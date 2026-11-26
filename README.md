@@ -135,7 +135,7 @@ our-daily-bread/
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR_USERNAME/our-daily-bread.git
+git clone https://github.com/rychdguzman/our_daily_bread_ai_devotional_companion.git
 
 cd our-daily-bread
 
